@@ -14,3 +14,5 @@ step 7 - now insert the datas into the column
 ![Screenshot 2024-07-30 121015](https://github.com/user-attachments/assets/3e6937c0-e54b-4c7b-80a6-67f1afdc14fc)
 step 8 - now select the column and then arrange them in ascending order 
 ![Screenshot 2024-07-30 121219](https://github.com/user-attachments/assets/0c48ed4f-6e77-4390-ac90-ccfccc460877)
+step 9 - now select the column and arrange it in descending order 
+![Screenshot 2024-07-30 121450](https://github.com/user-attachments/assets/6d1dcd59-f02a-45a2-a626-1ae7ee19a0a3)
